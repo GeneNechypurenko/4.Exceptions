@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01.StaticMembers/01.StaticMembers.csproj" />
+  <Project Path="02.Exceptions/02.Exceptions.csproj" />
+  <Project Path="03.TryParse/03.TryParse.csproj" />
+  <Project Path="HomeWork04/HomeWork04.csproj" />
+</Solution>
