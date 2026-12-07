@@ -49,6 +49,7 @@ catch (ArgumentException ex)                          // і порожня на�
 {
     Console.WriteLine($"Товар не створено: {ex.Message}");   // до повідомлення додано ім'я параметра: (Parameter 'price')
 }
+Console.WriteLine("---------------------------------");
 
 // ===== Кілька catch =====
 Product laptop = new Product("Ноутбук", 25000, 3);
@@ -69,6 +70,7 @@ foreach (int quantity in requests)
         Console.WriteLine($"Відмова: {ex.Message}");
     }
 }
+Console.WriteLine("---------------------------------");
 
 // ===== finally =====
 try
@@ -83,6 +85,7 @@ finally
 {
     laptop.PrintInfo();                               // виконується і після успішного продажу, і після помилки
 }
+Console.WriteLine("---------------------------------");
 
 // ===== Верхній рівень: catch (Exception) =====
 // Конкретні catch пишуть там, де знають, що робити з помилкою. Загальний — лише зверху, щоб програма не впала мовчки
